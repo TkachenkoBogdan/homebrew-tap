@@ -1,6 +1,6 @@
 cask "norn" do
-  version "4.2.0"
-  sha256 "3567299b09ea61513207ab0f6d108f97e5c16501325e6515fdc099c1a721099d"
+  version "4.3.0"
+  sha256 "4ceadff713f733c63246893b32b44481b91c7c3c182ef919b2e2aa4545638a1c"
 
   url "https://github.com/TkachenkoBogdan/homebrew-tap/releases/download/v#{version}/Norn.zip"
   name "Norn"
